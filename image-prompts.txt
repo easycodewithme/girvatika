@@ -1,0 +1,70 @@
+========================================================================
+GirVatika — Image Generation Prompts (for ChatGPT / any image AI)
+========================================================================
+The website works fully WITHOUT these images (it uses CSS/SVG placeholders).
+When you generate them, save each with the EXACT filename shown into the
+`assets/` folder, then tell me and I'll wire them into the site.
+
+Brand palette to keep consistent in every image:
+  • Deep forest green  #143026 / #1f4d36
+  • Rich gold          #c8962c / #e6c15a
+  • Warm ivory / cream #faf6ec
+Mood: premium, natural, Ayurvedic, warm golden light, clean, appetising.
+Keep the label text readable: "GirVatika · A2 Bilona Ghee · A2 Goodness, Bilona Purity".
+
+------------------------------------------------------------------------
+1) HERO JAR  →  assets/hero-jar.png   (transparent PNG, ~1200×1400, portrait)
+------------------------------------------------------------------------
+A photorealistic glass jar of golden A2 Bilona ghee with a gold lid, floating
+against a TRANSPARENT background, wrapped in a dramatic swirling splash of
+liquid golden ghee with droplets. Warm cinematic lighting, ultra clean,
+premium product-hero look. The jar has a round emblem label with an Indian
+Gir cow illustration and the text "GIR VATIKA — A2 BILONA GHEE". No text
+outside the label. Transparent PNG.
+
+------------------------------------------------------------------------
+2) PRODUCT SHOTS  →  assets/product-250.png, product-500.png,
+                      product-1000.png, product-family.png
+                      (square 1000×1000, soft cream background)
+------------------------------------------------------------------------
+Photorealistic glass jar of golden A2 Bilona ghee with gold lid and a green +
+gold circular Gir-cow label, centred on a soft cream/ivory background with a
+gentle golden glow and a small sprig of tulsi/holy basil beside it. One image
+per size — make the jar clearly small (250 ml), medium (500 ml), large (1 L),
+and a two-jar family pack for the last. Consistent angle and lighting across
+all four so they look like one product line.
+
+------------------------------------------------------------------------
+3) BILONA PROCESS  →  assets/process-1.png ... process-4.png
+                      (4:3, warm natural)
+------------------------------------------------------------------------
+A set of 4 warm, natural, documentary-style images, same visual style:
+  process-1.png — Indigenous Gir cows (reddish-brown, humped, floppy ears)
+                  grazing freely on green Rajkot pastures at golden hour.
+  process-2.png — A traditional clay pot of freshly set white curd/dahi.
+  process-3.png — Hands hand-churning curd with a wooden bilona churner
+                  in a rustic Indian kitchen, butter forming.
+  process-4.png — Golden ghee being poured/simmered in a brass pot,
+                  granular texture, steam, warm light.
+
+------------------------------------------------------------------------
+4) FOUNDER  →  assets/founder.png   (portrait 4:5)
+------------------------------------------------------------------------
+Warm, friendly portrait of an Indian male farmer-entrepreneur (Amiraj Vala,
+founder) standing on a green farm in Rajkot holding a jar of GirVatika ghee,
+Gir cows softly blurred behind him, golden-hour light, genuine smile,
+premium documentary style.
+
+------------------------------------------------------------------------
+5) OPTIONAL — GHEE TEXTURE  →  assets/ghee-texture.jpg  (wide 1600×900)
+------------------------------------------------------------------------
+Extreme close-up macro of granular golden ghee with a spoon lifting a
+scoop, soft warm light, luxurious and appetising. (Nice for section
+backgrounds.)
+
+------------------------------------------------------------------------
+6) OPTIONAL — OG / SOCIAL PREVIEW  →  assets/og-image.jpg  (1200×630)
+------------------------------------------------------------------------
+GirVatika hero jar with golden splash on a deep-green + gold background
+with the tagline "A2 Goodness, Bilona Purity" — for link-sharing previews.
+========================================================================
