@@ -249,18 +249,33 @@
     });
   }
 
-  /* -------- Hero tilt (mouse) -------- */
+  /* -------- Hero parallax + 3D tilt (mouse) -------- */
   if (!reduced) {
-    var tilt = document.querySelector("[data-tilt]");
-    var visual = document.querySelector(".hero__visual");
-    if (tilt && visual) {
-      visual.addEventListener("mousemove", function (e) {
-        var r = visual.getBoundingClientRect();
-        var x = (e.clientX - r.left) / r.width - 0.5;
-        var y = (e.clientY - r.top) / r.height - 0.5;
-        tilt.style.transform = "rotateY(" + (x * 10) + "deg) rotateX(" + (-y * 10) + "deg)";
+    var hero = document.querySelector(".hero");
+    var jar = document.querySelector(".hero__jar");
+    var glow = document.querySelector(".hero__jarglow");
+    var chip1 = document.querySelector(".hero__chip--1");
+    var chip2 = document.querySelector(".hero__chip--2");
+    if (hero && jar) {
+      var tX = 0, tY = 0, cX = 0, cY = 0, active = false;
+      hero.addEventListener("mousemove", function (e) {
+        var r = hero.getBoundingClientRect();
+        tX = (e.clientX - r.left) / r.width - 0.5;
+        tY = (e.clientY - r.top) / r.height - 0.5;
+        active = true;
       });
-      visual.addEventListener("mouseleave", function () { tilt.style.transform = ""; });
+      hero.addEventListener("mouseleave", function () { tX = 0; tY = 0; });
+      (function loop() {
+        cX += (tX - cX) * 0.09;
+        cY += (tY - cY) * 0.09;
+        jar.style.transform =
+          "perspective(900px) rotateY(" + (cX * 26) + "deg) rotateX(" + (-cY * 24) + "deg) " +
+          "translate3d(" + (cX * 55) + "px," + (cY * 42) + "px,0) scale(1.04)";
+        if (glow) glow.style.transform = "translate3d(" + (cX * -55) + "px," + (cY * -42) + "px,0)";
+        if (chip1) chip1.style.transform = "translate3d(" + (cX * 34) + "px," + (cY * 30 - 6) + "px,0)";
+        if (chip2) chip2.style.transform = "translate3d(" + (cX * -40) + "px," + (cY * -34 + 6) + "px,0)";
+        requestAnimationFrame(loop);
+      })();
     }
   }
 
